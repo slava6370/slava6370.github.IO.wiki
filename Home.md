@@ -23,3 +23,5 @@
 [День 3](https://github.com/slava6370/slava6370.github.IO/wiki/27.06.2018)
 
 [День 4](https://github.com/slava6370/slava6370.github.IO/wiki/28.06.2018)
+
+[День 5](https://github.com/slava6370/slava6370.github.IO/wiki/29.06.2018)
