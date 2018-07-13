@@ -39,3 +39,19 @@
 [День 11](https://github.com/slava6370/slava6370.github.IO/wiki/09.07.2018)
 
 [День 12](https://github.com/slava6370/slava6370.github.IO/wiki/10.07.2018)
+
+[День 13](https://github.com/slava6370/slava6370.github.IO/wiki/11.07.2018)
+
+[День 14](https://github.com/slava6370/slava6370.github.IO/wiki/12.07.2018)
+
+[День 15](https://github.com/slava6370/slava6370.github.IO/wiki/13.07.2018)
+
+[День 16](https://github.com/slava6370/slava6370.github.IO/wiki/16.07.2018)
+
+[День 17](https://github.com/slava6370/slava6370.github.IO/wiki/17.07.2018)
+
+[День 18](https://github.com/slava6370/slava6370.github.IO/wiki/18.07.2018)
+
+[День 19](https://github.com/slava6370/slava6370.github.IO/wiki/19.07.2018)
+
+[День 20](https://github.com/slava6370/slava6370.github.IO/wiki/20.07.2018)
